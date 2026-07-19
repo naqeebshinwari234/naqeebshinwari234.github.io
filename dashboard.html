@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Study Hub — Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen bg-slate-50 text-slate-900 antialiased">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus:shadow">Skip to main content</a>
+
+    <div class="lg:pl-72">
+      <aside class="border-b border-slate-200 bg-white/90 backdrop-blur lg:fixed lg:inset-y-0 lg:left-0 lg:w-72 lg:border-b-0 lg:border-r">
+        <div class="flex h-full flex-col">
+          <div class="flex items-center gap-3 border-b border-slate-200 px-5 py-5">
+            <span class="grid size-10 place-items-center rounded-xl bg-indigo-600 text-sm font-bold text-white">AI</span>
+            <div>
+              <p class="text-sm font-semibold text-slate-900">AI Study Hub</p>
+              <p class="text-xs text-slate-500">Learning Dashboard</p>
+            </div>
+          </div>
+
+          <nav class="overflow-x-auto px-3 py-4 lg:overflow-visible" aria-label="Sidebar navigation">
+            <ul class="flex gap-2 lg:flex-col">
+              <li><a href="#" class="inline-flex items-center gap-2 rounded-xl bg-indigo-50 px-4 py-2 text-sm font-medium text-indigo-700 ring-1 ring-inset ring-indigo-200 transition hover:bg-indigo-100">Dashboard</a></li>
+              <li><a href="#" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900">Analytics</a></li>
+              <li><a href="#" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900">Notes</a></li>
+              <li><a href="#" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900">AI Tutor</a></li>
+              <li><a href="#" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900">Flashcards</a></li>
+              <li><a href="#" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900">Quizzes</a></li>
+              <li><a href="#" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900">Study Planner</a></li>
+              <li><a href="#" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900">Settings</a></li>
+              <li><a href="#" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900">Profile</a></li>
+              <li><button type="button" class="inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-medium text-rose-600 transition hover:bg-rose-50">Logout</button></li>
+            </ul>
+          </nav>
+        </div>
+      </aside>
+
+      <header class="sticky top-0 z-30 border-b border-slate-200 bg-slate-50/90 backdrop-blur">
+        <div class="mx-auto flex w-full max-w-[1600px] flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+          <div>
+            <h1 class="text-2xl font-semibold tracking-tight sm:text-3xl">Dashboard</h1>
+            <p class="text-sm text-slate-500">Sunday, July 19 — Keep your momentum going.</p>
+          </div>
+          <div class="flex w-full flex-wrap items-center gap-3 sm:w-auto">
+            <label class="relative min-w-0 flex-1 sm:w-80">
+              <span class="sr-only">Global search</span>
+              <input type="search" placeholder="Search notes, quizzes, topics..." class="w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm outline-none transition focus:border-indigo-300 focus:ring-4 focus:ring-indigo-100" />
+            </label>
+            <button type="button" class="rounded-xl border border-slate-200 bg-white p-2.5 text-slate-500 transition hover:-translate-y-0.5 hover:text-indigo-600" aria-label="Notifications">🔔</button>
+            <button type="button" class="rounded-xl border border-slate-200 bg-white p-2.5 text-slate-500 transition hover:-translate-y-0.5 hover:text-indigo-600" aria-label="Messages">💬</button>
+            <button type="button" class="rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-medium text-slate-500 transition hover:bg-slate-100" aria-label="Theme placeholder">Theme</button>
+            <button type="button" class="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-medium text-slate-700 transition hover:-translate-y-0.5 hover:shadow-sm" aria-label="User profile">
+              <span class="grid size-8 place-items-center rounded-lg bg-slate-900 text-xs font-semibold text-white">NS</span>
+              <span class="hidden sm:inline">Hi, Naqeeb</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main id="main-content" class="mx-auto w-full max-w-[1600px] space-y-6 px-4 py-6 sm:px-6 lg:px-8">
+        <section class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <h2 class="text-xl font-semibold tracking-tight">Welcome back, Naqeeb 👋</h2>
+              <p class="mt-1 text-sm text-slate-500">You are 68% closer to this month’s mastery target. Keep showing up.</p>
+            </div>
+            <button type="button" class="rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-medium text-white transition hover:-translate-y-0.5 hover:bg-indigo-500">Start Focus Session</button>
+          </div>
+        </section>
+
+        <section aria-labelledby="quick-stats-title" class="space-y-3">
+          <h2 id="quick-stats-title" class="text-sm font-semibold uppercase tracking-wide text-slate-500">Quick Stats</h2>
+          <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-6">
+            <article class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><p class="text-xs text-slate-500">Study Hours</p><p class="mt-2 text-2xl font-semibold">124h</p></article>
+            <article class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><p class="text-xs text-slate-500">Completed Notes</p><p class="mt-2 text-2xl font-semibold">89</p></article>
+            <article class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><p class="text-xs text-slate-500">Quizzes Completed</p><p class="mt-2 text-2xl font-semibold">47</p></article>
+            <article class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><p class="text-xs text-slate-500">Current Streak</p><p class="mt-2 text-2xl font-semibold">16 days</p></article>
+            <article class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><p class="text-xs text-slate-500">Achievements</p><p class="mt-2 text-2xl font-semibold">12</p></article>
+            <article class="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm"><p class="text-xs text-slate-500">Average Score</p><p class="mt-2 text-2xl font-semibold">92%</p></article>
+          </div>
+        </section>
+
+        <section class="grid gap-4 xl:grid-cols-3">
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm xl:col-span-2">
+            <h2 class="text-lg font-semibold">Continue Learning</h2>
+            <p class="mt-1 text-sm text-slate-500">Machine Learning Foundations — Module 7: Regression Models</p>
+            <div class="mt-4 h-2 rounded-full bg-slate-100">
+              <div class="h-2 w-2/3 rounded-full bg-indigo-600"></div>
+            </div>
+            <div class="mt-3 flex flex-wrap items-center justify-between gap-3 text-sm">
+              <span class="text-slate-500">68% complete · ~2h 20m remaining</span>
+              <button type="button" class="rounded-xl bg-slate-900 px-4 py-2 text-sm font-medium text-white transition hover:bg-slate-700">Continue Course</button>
+            </div>
+          </article>
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <h2 class="text-lg font-semibold">AI Assistant</h2>
+            <p class="mt-1 text-sm text-slate-500">Smart tools for faster, deeper study sessions.</p>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li><button type="button" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-left transition hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700">Ask AI</button></li>
+              <li><button type="button" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-left transition hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700">Summarize Notes</button></li>
+              <li><button type="button" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-left transition hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700">Generate Quiz</button></li>
+              <li><button type="button" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-left transition hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700">Explain Topic</button></li>
+              <li><button type="button" class="w-full rounded-xl border border-slate-200 px-3 py-2 text-left transition hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700">Create Flashcards</button></li>
+            </ul>
+            <p class="mt-4 text-xs text-slate-400">Placeholder: personalized AI recommendations, voice tutor, and adaptive roadmap.</p>
+          </article>
+        </section>
+
+        <section aria-labelledby="quick-actions-title" class="space-y-3">
+          <h2 id="quick-actions-title" class="text-sm font-semibold uppercase tracking-wide text-slate-500">Quick Actions</h2>
+          <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+            <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow"><p class="text-lg">📤</p><h3 class="mt-2 font-semibold">Upload Notes</h3><p class="mt-1 text-sm text-slate-500">Add files for AI-powered analysis.</p></article>
+            <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow"><p class="text-lg">📝</p><h3 class="mt-2 font-semibold">Create Note</h3><p class="mt-1 text-sm text-slate-500">Start a fresh study note instantly.</p></article>
+            <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow"><p class="text-lg">✨</p><h3 class="mt-2 font-semibold">Generate Summary</h3><p class="mt-1 text-sm text-slate-500">Condense long content in seconds.</p></article>
+            <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow"><p class="text-lg">🎯</p><h3 class="mt-2 font-semibold">Practice Quiz</h3><p class="mt-1 text-sm text-slate-500">Test comprehension with timed quizzes.</p></article>
+            <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow"><p class="text-lg">🗓️</p><h3 class="mt-2 font-semibold">View Planner</h3><p class="mt-1 text-sm text-slate-500">Track assignments and exam prep.</p></article>
+            <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow"><p class="text-lg">🧠</p><h3 class="mt-2 font-semibold">Review Flashcards</h3><p class="mt-1 text-sm text-slate-500">Reinforce concepts with spaced repetition.</p></article>
+          </div>
+        </section>
+
+        <section class="grid gap-4 2xl:grid-cols-3">
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm 2xl:col-span-2">
+            <h2 class="text-lg font-semibold">Recent Notes</h2>
+            <div class="mt-4 overflow-x-auto">
+              <table class="min-w-full text-left text-sm">
+                <thead class="text-xs uppercase tracking-wide text-slate-500">
+                  <tr>
+                    <th class="pb-3 font-medium">Title</th>
+                    <th class="pb-3 font-medium">Subject</th>
+                    <th class="pb-3 font-medium">Date</th>
+                    <th class="pb-3 font-medium">Status</th>
+                    <th class="pb-3 font-medium text-right">Action</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  <tr><td class="py-3">Neural Networks Basics</td><td class="py-3 text-slate-600">AI</td><td class="py-3 text-slate-600">Jul 18</td><td class="py-3"><span class="rounded-full bg-emerald-50 px-2 py-1 text-xs font-medium text-emerald-700">Reviewed</span></td><td class="py-3 text-right"><button type="button" class="rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-medium hover:bg-slate-100">Open</button></td></tr>
+                  <tr><td class="py-3">Organic Chemistry Revision</td><td class="py-3 text-slate-600">Chemistry</td><td class="py-3 text-slate-600">Jul 17</td><td class="py-3"><span class="rounded-full bg-amber-50 px-2 py-1 text-xs font-medium text-amber-700">Pending</span></td><td class="py-3 text-right"><button type="button" class="rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-medium hover:bg-slate-100">Open</button></td></tr>
+                  <tr><td class="py-3">World War II Timeline</td><td class="py-3 text-slate-600">History</td><td class="py-3 text-slate-600">Jul 15</td><td class="py-3"><span class="rounded-full bg-indigo-50 px-2 py-1 text-xs font-medium text-indigo-700">AI Summarized</span></td><td class="py-3 text-right"><button type="button" class="rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-medium hover:bg-slate-100">Open</button></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <div>
+              <h2 class="text-lg font-semibold">Upcoming Tasks</h2>
+              <ul class="mt-3 space-y-3 text-sm">
+                <li class="rounded-xl border border-slate-200 p-3"><p class="font-medium">Math Assignment</p><p class="text-slate-500">Due Jul 21 · High priority</p></li>
+                <li class="rounded-xl border border-slate-200 p-3"><p class="font-medium">Biology Quiz</p><p class="text-slate-500">Due Jul 22 · Medium priority</p></li>
+                <li class="rounded-xl border border-slate-200 p-3"><p class="font-medium">Physics Lab Report</p><p class="text-slate-500">Due Jul 24 · High priority</p></li>
+              </ul>
+            </div>
+            <div>
+              <h2 class="text-lg font-semibold">Announcements</h2>
+              <p class="mt-3 rounded-xl border border-slate-200 bg-slate-50 p-3 text-sm text-slate-600">New AI Tutor update rolls out next week with smarter contextual explanations.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="grid gap-4 xl:grid-cols-2">
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <h2 class="text-lg font-semibold">Study Goals</h2>
+            <div class="mt-4 space-y-4">
+              <div><div class="mb-1 flex items-center justify-between text-sm"><span>Daily Goal</span><span class="text-slate-500">72%</span></div><div class="h-2 rounded-full bg-slate-100"><div class="h-2 w-[72%] rounded-full bg-indigo-600"></div></div></div>
+              <div><div class="mb-1 flex items-center justify-between text-sm"><span>Weekly Goal</span><span class="text-slate-500">54%</span></div><div class="h-2 rounded-full bg-slate-100"><div class="h-2 w-[54%] rounded-full bg-indigo-600"></div></div></div>
+              <div><div class="mb-1 flex items-center justify-between text-sm"><span>Monthly Goal</span><span class="text-slate-500">68%</span></div><div class="h-2 rounded-full bg-slate-100"><div class="h-2 w-[68%] rounded-full bg-indigo-600"></div></div></div>
+            </div>
+          </article>
+          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <h2 class="text-lg font-semibold">Productivity</h2>
+            <div class="mt-4 grid grid-cols-2 gap-3">
+              <div class="rounded-xl border border-slate-200 p-3"><p class="text-xs text-slate-500">Focus Time</p><p class="mt-1 text-xl font-semibold">3h 40m</p></div>
+              <div class="rounded-xl border border-slate-200 p-3"><p class="text-xs text-slate-500">Study Sessions</p><p class="mt-1 text-xl font-semibold">5</p></div>
+              <div class="rounded-xl border border-slate-200 p-3"><p class="text-xs text-slate-500">Revision Progress</p><p class="mt-1 text-xl font-semibold">63%</p></div>
+              <div class="rounded-xl border border-slate-200 p-3"><p class="text-xs text-slate-500">Learning Streak</p><p class="mt-1 text-xl font-semibold">16 days</p></div>
+            </div>
+          </article>
+        </section>
+      </main>
+
+      <footer class="border-t border-slate-200 bg-white">
+        <div class="mx-auto flex w-full max-w-[1600px] flex-wrap items-center justify-between gap-2 px-4 py-4 text-sm text-slate-500 sm:px-6 lg:px-8">
+          <p>AI Study Hub</p>
+          <p>v1.0.0 · © 2026 All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
